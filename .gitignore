@@ -1,0 +1,9 @@
+echo ".terraform/
+*.exe
+*.log
+__pycache__/
+*.pyc
+.env
+.vscode/
+node_modules/
+" > .gitignore
